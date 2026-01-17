@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student info</title>
+</head>
+<body>
+    <h2>Student information</h2>
+
+    <p><strong>Name:</strong> {{ user.name }}</p>
+    <p><strong>Age:</strong> {{ user.age }}</p>
+    <p><strong>Password:</strong> {{ user.password }}</p>
+    <p><strong>Nickname:</strong> {{ user.nickname }}</p>
+    <a href="{{ url_for('info_user.login') }}">Back to check</a>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Check user</title>
+</head>
+<body>
+    <h2>Check user:</h2>
+
+    {% if error %}
+        <p style="color:red">{{ error }}</p>
+    {% endif %}
+
+
+    <form method="POST">
+        <label>Password:</label><br>
+        <input type="text" name="Password" required><br><br>
+
+        <button type="submit">Check User</button>
+    </form>
+</body>
+</html>
